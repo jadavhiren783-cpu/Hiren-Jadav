@@ -1,0 +1,6 @@
+{
+  "name": "Saubhagya Restaurant & Banquet, Dholka",
+  "description": "Pure vegetarian family dining, online food ordering, and grand AC banquet hall booking in Dholka, Gujarat. Call or WhatsApp +91 96245 74526.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
